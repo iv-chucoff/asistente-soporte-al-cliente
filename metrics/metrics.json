@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini",
+  "temperature": 0.2,
+  "prompt_tokens": 700,
+  "completion_tokens": 105,
+  "total_tokens": 805,
+  "estimated_cost_usd": 0.00016800000000000002,
+  "latency_seconds": 2.56484189996263,
+  "timestamp": "2026-02-16T19:59:39.838746"
+}

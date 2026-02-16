@@ -1,0 +1,9 @@
+{
+  "answer": "Para solicitar un préstamo, abre la app y sigue estos pasos: 1. Ve a la sección 'Préstamos'. 2. Selecciona el tipo de préstamo que deseas. 3. Completa la información requerida. 4. Revisa y confirma tu solicitud. 5. Espera la aprobación y sigue las instrucciones que te enviarán.",
+  "confidence": 0.9,
+  "actions": [
+    "open_loans_section",
+    "select_loan_type",
+    "complete_application"
+  ]
+}
